@@ -2,7 +2,7 @@
 
 ### ProxyZen — private proxies with instant delivery
 
-IPv4 · IPv6 · Residential · Mobile — HTTP(S) & SOCKS5. Dedicated IPs from 3 days, residential and mobile per GB in 140+ countries.
+IPv4 · IPv6 · Residential · Mobile — HTTP(S) & SOCKS5. Dedicated IPs from 3 days, residential and mobile per GB in 204+ countries.
 
 🌐 [proxyzen.net](https://proxyzen.net) · 📖 [API docs](https://proxyzen.net/en/api) · 💬 [@proxyzen_agent](https://t.me/proxyzen_agent)
 
